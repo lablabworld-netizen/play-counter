@@ -1,0 +1,16 @@
+{
+  "name": "play-counter",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lablab-plays",
+      "database_id": "3372a186-102b-49ce-9fd2-3bd886bcc64b"
+    }
+  ],
+  "routes": [
+    { "pattern": "api.lablab-studio.com", "custom_domain": true }
+  ]
+}
